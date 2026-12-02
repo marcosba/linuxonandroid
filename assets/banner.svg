@@ -1,0 +1,36 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#07152c"/>
+      <stop offset=".5" stop-color="#102e58"/>
+      <stop offset="1" stop-color="#050b1b"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".3" stop-color="#83caff"/>
+      <stop offset=".55" stop-color="#fff"/>
+      <stop offset="1" stop-color="#4c8cbd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <g fill="none" stroke="#4dbaff" opacity=".25">
+    <circle cx="1010" cy="170" r="145" stroke-width="2"/>
+    <circle cx="1010" cy="170" r="112"/>
+    <circle cx="1010" cy="170" r="80"/>
+    <path d="M800 170H1200M1010 0V360M850 50L1170 290M850 290L1170 50"/>
+  </g>
+  <path d="M0 300L1200 60" stroke="#66d8ff" stroke-width="1" opacity=".25"/>
+  <rect x="70" y="58" width="1060" height="244" rx="22" fill="#07172c" stroke="#6ac9ff" stroke-width="2"/>
+  <rect x="85" y="73" width="1030" height="214" rx="15" fill="none" stroke="#b8e8ff" opacity=".18"/>
+  <text x="112" y="113" font-family="monospace" font-size="13" fill="#8edbff" letter-spacing="4">MOBILE LINUX PROJECT / 001</text>
+  <text x="108" y="190" font-family="Arial,sans-serif" font-size="57" font-weight="bold" fill="url(#chrome)">DEBIAN XFCE</text>
+  <text x="112" y="228" font-family="Arial,sans-serif" font-size="21" fill="#c6eaff">YOUR ANDROID. YOUR LINUX DESKTOP.</text>
+  <g transform="translate(910 110)">
+    <rect width="125" height="95" rx="12" fill="#12385b" stroke="#8ddaff" stroke-width="2"/>
+    <path d="M25 32L48 52L25 72M61 72H98" fill="none" stroke="#bdeeff" stroke-width="4"/>
+    <path d="M-15 112H140" stroke="#8ddaff" stroke-width="4"/>
+  </g>
+  <text x="112" y="267" font-family="monospace" font-size="13" fill="#70cfff">TERMUX  /  PROOT  /  X11  /  NO ROOT</text>
+  <text x="1080" y="267" text-anchor="end" font-family="monospace" font-size="12" fill="#70cfff">EST. 2026</text>
+</svg>
