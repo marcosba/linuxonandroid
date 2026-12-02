@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Debian XFCE on Android" width="100%">
+</p>
+
 # Debian XFCE on Android via Termux and Termux:X11
 
 Run a lightweight Linux desktop environment on an Android device without rooting it.
